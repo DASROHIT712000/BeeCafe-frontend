@@ -3,7 +3,7 @@ import './globals.css';
 export const metadata = {
   title: 'Bee Cafe',
   description: 'Cold coffee, mojitos, pizza and momos at Bee Cafe, Landmark Tower, Dum Dum, Kolkata.',
-  icons: { icon: '/public/favicon.png', apple: '/public/favicon.png' },
+  icons: { icon: '/favicon.png', apple: '/favicon.png' },
 };
 export const viewport = { viewportFit: 'cover' };
 
